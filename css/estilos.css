@@ -1,0 +1,357 @@
+:root {
+    --titulo: #F5EDE3;
+    --fondo: #1A1714;
+    --principal: #C04A1E;
+    --fuente: #C98B2A;
+    --borde: #3D3028;
+}
+
+body {
+    background-color: var(--fondo);
+    font-family: Arial, sans-serif;
+    margin: 15px;
+    padding: 15px;
+    padding-top: 50px;
+}
+
+.navbar {
+    background-color: var(--titulo) !important;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.setionp{
+    background-color: var(--titulo);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.navbar-brand, .nav-link {
+    color: var(--principal) !important;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav-link:hover {
+    color: var(--fuente) !important;
+    transition: all 0.3s ease;
+    font-size: medium;
+}
+
+.hero-header {
+    height: 450px;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.2)),
+        url("../images/milasebas.png") center center / cover no-repeat;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+    margin-bottom: 30px;
+}
+
+.hero-tag {
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--fuente);
+    margin-bottom: 10px;
+}
+
+.hero-header h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 48px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero-header p {
+    font-size: 17px;
+    max-width: 600px;
+    color: #e0e0e0;
+    margin-bottom: 25px;
+}
+
+.plato-card {
+    background-color: #f8f9f0;
+    border: 2px solid var(--borde);
+    border-radius: 20px;
+    padding: 25px;
+    color: var(--principal);
+    font-family: Arial, sans-serif;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.plato-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.plato-card h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 26px;
+    color: var(--principal);
+}
+
+.plato-card .precio {
+    font-size: 22px;
+    color: var(--fuente);
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.plato-card ul {
+    color: gray;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.acomp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.acomp-card {
+    background-color: #f8f9f0;
+    border: 2px solid #d8f3dc;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.acomp-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.acomp-nombre {
+    color: var(--principal);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.acomp-precio {
+    color: var(--fuente);
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.pedido-img {
+  position: absolute;  
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;        
+  object-fit: cover;  
+  z-index: 1;          
+}
+
+.hero-pedido::before {
+border-radius: 15px;
+content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 2; 
+}
+
+.hero-tag, 
+.hero-pedido h1, 
+.hero-pedido p, 
+.hero-pedido .d-flex {
+  position: relative;  
+  z-index: 3;
+  margin-top: 50px;         
+}
+
+.hero-pedido {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 80px 60px;
+  overflow: hidden;
+  margin-top: 50px;
+  margin-bottom: 80px; 
+}
+
+.hero-tag {
+  font-size: 3rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.hero-pedido h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  max-width: 520px;
+}
+
+.hero-pedido p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.hero-pedido .d-flex {
+  margin-bottom: 40px;
+}
+
+.color-blanco {
+    color: var(--titulo);
+}
+
+.btn-rest {
+    background-color: var(--principal);
+    color: var(--titulo);
+    border: none;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-rest:hover {
+    background-color: var(--fuente);
+    color: var(--fondo);
+    transform: scale(1.05);
+}
+
+.btn-rest:active {
+    transform: scale(0.97);
+}
+
+.modal-pedido {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.modal-caja {
+    background: #1c1c1c;
+    border-radius: 16px;
+    border: 1px solid #3a3a3a;
+    padding: 2rem;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--borde);
+}
+
+.modal-titulo {
+    color: var(--fuente);
+    margin: 0;
+}
+
+.modal-cerrar {
+    background: none;
+    border: none;
+    color: var(--fuente);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.modal-cerrar:hover {
+    color: var(--titulo);
+}
+
+.modal-divisor {
+    border-color: var(--borde);
+}
+
+.btn-confirmar {
+    width: 100%;
+    padding: 10px;
+    margin-top: 0.5rem;
+    background: var(--principal);
+    color: var(--titulo);
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-confirmar:hover {
+    background: var(--fuente);
+}
+
+.exito-pedido {
+    display: none;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.exito-icono {
+    font-size: 48px;
+    margin-bottom: 1rem;
+}
+
+.exito-resumen {
+    color: var(--fuente);
+    margin-top: 0.5rem;
+}
+
+.exito-nota {
+    color: var(--fuente);
+    font-size: 13px;
+    margin-top: 0.8rem;
+}
+
+.error-msg {
+    color: var(--principal);
+    font-size: 12px;
+    display: none;
+}
+
+.error-msg.visible {
+    display: block;
+}
+
+.input-error {
+    border-color: var(--principal) !important;
+}
+
+footer{
+    background: var(--fuente);
+    color: var(--fondo);
+    padding: 20px 0;
+    border-top: 4px solid var(--fuente);
+    border-radius: 15px;
+    ;
+}

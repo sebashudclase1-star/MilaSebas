@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="icon" href="images/icono.jpg" type="image/png" sizes="16x16">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>MilaSebas | Restaurante</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top py-3">
+            <div class="container px-1 px-lg-2">
+                <a class="navbar-brand fw-bold" href="#" style="font-size: 24px;">
+                    <i class="fa-solid fa-utensils"></i> MilaSebas
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                    <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item px-4"><a class="nav-link active" href="#" style="font-size: 20px;">Inicio</a></li>
+                        <li class="nav-item px-4"><a class="nav-link" href="#menu" style="font-size: 20px;">Menú</a></li>
+                        <li class="nav-item px-4"><a class="nav-link" href="#reservas" style="font-size: 20px;">Reservas</a></li>
+                        <li class="nav-item px-4"><a class="nav-link" href="#pedido" style="font-size: 20px;">Hacer pedido</a></li>
+                    </ul>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="banner">
+            <img src="images/encabezado.png" alt="Banner MilaSebas" 
+                 style="width: 100%; height: 300px; object-fit: cover; border-radius: 15px; margin-bottom: 20px;">
+        </section>
+
+        <section id="menu" class="seccion-menu">
+            <div class="encabezado">
+                <h2 class="color-blanco"><em>Nuestro Menú:</em></h2>
+                <p class="color-blanco">Dos platos principales, infinitas razones para volver.</p>
+            </div>
+
+           <div class="row g-4 mb-5">
+    <div class="col-md-6">
+        <div class="plato-card">
+            <img src="images/pollo.jpg" alt="Milanesa de pollo">
+            <h3><i class="fa-solid fa-drumstick-bite me-2"></i>Milanesa de Pollo</h3>
+            <div class="precio">$25.000</div>
+            <p>Pechuga de pollo apanada en pan rallado especiado, frita hasta obtener una costra dorada y crujiente. Jugosa por dentro, perfecta por fuera.</p>
+            <ul>
+                <li>Pechuga de pollo 200g</li>
+                <li>Apanado especial de la casa</li>
+                <li>Acompañante a elección</li>
+            </ul>
+            <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="plato-card">
+            <img src="images/cerdo.avif" alt="Milanesa de cerdo">
+            <h3><i class="fa-solid fa-bacon me-2"></i>Milanesa de Cerdo</h3>
+            <div class="precio">$25.000</div>
+            <p>Lomo de cerdo tierno apanado con nuestra mezcla secreta de especias. Una combinación perfecta de sabor y textura que no olvidarás.</p>
+            <ul>
+                <li>Lomo de cerdo 200g</li>
+                <li>Apanado especial de la casa</li>
+                <li>Acompañante a elección</li>
+            </ul>
+            <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+        </div>
+    </div>
+</div>
+
+        </section>
+<div id="reservas" class="encabezado mt-4">
+    <h2 class="color-blanco"><em>Acompañantes</em></h2>
+    <p class="color-blanco">Elige el que más te guste para completar tu plato.</p>
+</div>
+
+<div class="acomp-grid">
+    <div class="acomp-card">
+        <img src="images/papas.jpg" alt="Papas">
+        <div class="acomp-nombre">Papas a la francesa</div>
+        <div class="acomp-precio">$12.000</div>
+        <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+    </div>
+    <div class="acomp-card">
+        <img src="images/frijoles.jpg" alt="Frijoles">
+        <div class="acomp-nombre">Frijoles</div>
+        <div class="acomp-precio">$10.000</div>
+        <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+    </div>
+    <div class="acomp-card">
+        <img src="images/ensalada.jpg" alt="Ensalada">
+        <div class="acomp-nombre">Ensalada fresca</div>
+        <div class="acomp-precio">$8.000</div>
+        <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+    </div>
+    <div class="acomp-card">
+        <img src="images/gaseosas.jpg" alt="Gaseosa">
+        <div class="acomp-nombre">Gaseosa</div>
+        <div class="acomp-precio">$10.000</div>
+        <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+    </div>
+    <div class="acomp-card">
+        <img src="images/jugos.jpg" alt="Jugos">
+        <div class="acomp-nombre">Jugo natural</div>
+        <div class="acomp-precio">$12.000</div>
+        <a href="#reservas" class="btn btn-rest mt-3 d-inline-block">Agregar</a>
+    </div>
+</div>
+    </main>
+    
+    <section id="pedido" class="hero-pedido">
+            <div class="hero-tag">Aca puedes adelantar tu pedido:</div>
+            <h1 class="color-blanco"><em>Puedes realizar tu pedido con 30 minutos de anticipación.</em></h1>
+            <p class="color-blanco">En MilaSebas tenemos la posibilidad de tener directamente tu pedido antes de llegar al lugar o si en caso tal puedes pedir para llevarlo. Esto te ayudara con el tiempo de pedido y la ocupación en el restaurante.</p>
+            <div class="d-flex gap-3">
+                <a onclick="abrirPedido()" class="btn btn-outline-light rounded-pill px-4" style="cursor:pointer;">Hacer pedido</a>
+            </div>
+    
+    </section>
+
+    <section>
+    <div id="modal-pedido" class="modal-pedido">
+    <div class="modal-caja">
+    
+    <div id="formulario-pedido">
+      <div class="modal-header-pedido">
+        <h4 class="modal-titulo">Hacer pedido</h4>
+        <button onclick="cerrarPedido()" class="modal-cerrar">✕</button>
+      </div>
+
+      <form id="form-pedido">
+        <div class="mb-3">
+          <label class="form-label text-white-50">Nombre completo *</label>
+          <input type="text" id="p-nombre" class="form-control bg-dark text-white border-secondary" placeholder="Ej: María García">
+          <div class="error-msg" id="err-nombre">Por favor ingresa tu nombre.</div>
+        </div>
+
+        <div class="row">
+          <div class="col-6 mb-3">
+            <label class="form-label text-white-50">Teléfono *</label>
+            <input type="tel" id="p-telefono" class="form-control bg-dark text-white border-secondary" placeholder="300 000 0000">
+            <div class="error-msg" id="err-tel">Número inválido.</div>
+          </div>
+          <div class="col-6 mb-3">
+            <label class="form-label text-white-50">¿Cómo lo recibes? *</label>
+            <select id="p-tipo" class="form-select bg-dark text-white border-secondary">
+              <option value="">Seleccionar</option>
+              <option value="en_lugar">En el lugar</option>
+              <option value="para_llevar">Para llevar</option>
+            </select>
+            <div class="error-msg" id="err-tipo">Selecciona una opción.</div>
+          </div>
+        </div>
+
+        <hr class="modal-divisor">
+
+        <div class="mb-3">
+          <label class="form-label text-white-50">Plato principal</label>
+          <select id="p-plato" class="form-select bg-dark text-white border-secondary">
+            <option value="">Seleccionar plato</option>
+            <option value="pollo">Milanesa de Pollo — $25.000</option>
+            <option value="cerdo">Milanesa de Cerdo — $25.000</option>
+            <option value="ambos">Ambos (2 platos)</option>
+          </select>
+          <div class="error-msg" id="err-plato">Selecciona un plato.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label text-white-50">Acompañante 1</label>
+          <select id="p-acomp" class="form-select bg-dark text-white border-secondary">
+            <option value="">Seleccionar acompañante</option>
+            <option value="papas">Papas a la francesa — $10.000</option>
+            <option value="frijoles">Frijoles — $7.000</option>
+            <option value="ensalada">Ensalada fresca — $5.000</option>
+            <option value="gaseosa">Gaseosa — $10.000</option>
+            <option value="jugo">Jugo natural — $12.000</option>
+          </select>
+          <div class="error-msg" id="err-acomp">Selecciona un acompañante.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label text-white-50">Acompañante 2</label>
+          <select id="p-acomp" class="form-select bg-dark text-white border-secondary">
+            <option value="">Seleccionar acompañante</option>
+            <option value="papas">Papas a la francesa — $10.000</option>
+            <option value="frijoles">Frijoles — $7.000</option>
+            <option value="ensalada">Ensalada fresca — $5.000</option>
+            <option value="gaseosa">Gaseosa — $10.000</option>
+            <option value="jugo">Jugo natural — $12.000</option>
+          </select>
+          <div class="error-msg" id="err-acomp">Selecciona un acompañante.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label text-white-50">Notas adicionales (opcional)</label>
+          <input type="text" id="p-notas" class="form-control bg-dark text-white border-secondary" placeholder="Ej: sin cebolla, extra salsa...">
+        </div>
+
+        <button type="button" onclick="enviarPedido()" class="btn-confirmar">Confirmar pedido →</button>
+      </form>
+    </div>
+
+    <div id="exito-pedido" class="exito-pedido">
+      <div class="exito-icono">✅</div>
+      <h4 class="modal-titulo">¡Pedido recibido!</h4>
+      <p id="resumen-final" class="exito-resumen"></p>
+      <p class="exito-nota">Recuerda llegar en 30 minutos o menos.</p>
+      <button onclick="cerrarPedido()" class="btn btn-outline-light mt-3">Cerrar</button>
+    </div>
+
+     </div>
+    </div>
+
+    
+    </section>
+
+    <footer id="footer">
+        <div class="container text-center">
+            <h3>Amar la cocina es parte de esta experiencia</h3>
+            <p> Medellín, Colombia </p>
+            <p><em>© 2026 Restaurante MilaSebas. Todos los derechos reservados.</em></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
